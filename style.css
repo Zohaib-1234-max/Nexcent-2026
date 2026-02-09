@@ -69,7 +69,7 @@ section {
     flex-direction: column;
     gap: 15px;
     padding-top: 30px;
-    width: 20rem;
+    width: 26rem;
 }
 
 .hero1 h1 {
@@ -172,8 +172,16 @@ section {
     align-items: center;
 }
 
-hero3 h2 {
+.hero3 h2 {
+
+
+    font-weight: 700;
+
+    font-size: 25.06px;
+    line-height: 30.63px;
+
     text-align: center;
+
 }
 
 .hero3 p {
@@ -257,7 +265,7 @@ hero3 h2 {
     height: 22rem;
     display: flex;
     justify-content: space-around;
-    background-color: yellow;
+    background-color: white;
     padding-top: 15.82px;
     padding-right: 100.23px;
     padding-bottom: 66.82px;
@@ -283,26 +291,208 @@ hero3 h2 {
     gap: 1rem;
 }
 
-.hero5{
-    background-color: lightgreen;
+.hero5 {
+    background-color: white;
     width: 100%;
     height: 12rem;
     padding-top: 30px;
     display: flex;
-    
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: #F5F7FA;
+
 }
 
-.content5{
-    width: 40%;
+.content5 {
+    width: 30%;
     height: 7rem;
-    background-color: yellow;
+     background-color: #F5F7FA;
 }
 
-.smallboxes{
-     width: 40%;
-    height: 7rem;
-    background-color: pink;
+.smallboxes {
+    width: 33%;
+    height: 8rem;
+    background-color: #F5F7FA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
 }
+
+.row1 {
+    display: flex;
+    gap: 6rem;
+}
+
+.row2 {
+    display: flex;
+    gap: 6rem;
+}
+
+.zobi1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hero6 {
+    width: 100%;
+    height: 30rem;
+    background-color: white;
+}
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    padding-top: 3rem;
+    background-color: #F5F7FA;
+    padding-bottom: 2rem;
+}
+
+.heading button {
+    background-color: #4CAF4F;
+    color: white;
+    border: transparent;
+    opacity: 1;
+    padding-top: 9.74px;
+    padding-right: 22.27px;
+    padding-bottom: 9.74px;
+    padding-left: 22.27px;
+    gap: 5.57px;
+    border-radius: 2.78px;
+}
+
+.cat1 {
+    font-size: 45px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.cat2 {
+    font-size: 45px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* .footing {
+    padding-top: 2rem;
+} */
+
+.footer {
+    width: 100%;
+    max-width: 100%;
+    height: 15rem;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.country {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 66px;
+}
+
+.german {
+    width: 26vw;
+}
+
+.german h2 {
+    color: white;
+    padding: 10px;
+}
+
+.german img {
+    padding: 10px;
+}
+
+.german p {
+    color: white;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.france {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.france p {
+    color: white;
+    font-size: 13px;
+    line-height: 13px;
+    font-weight: 400;
+
+}
+
+.france h3 {
+    padding-bottom: 12px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.hungary {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+    width: 11vw;
+}
+
+.hungary p {
+    color: white;
+    font-size: 13px;
+    line-height: 13px;
+    font-weight: 400;
+
+}
+
+.hungary h3 {
+    padding-bottom: 12px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.italy {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+    width: 20vw;
+}
+
+.italy h3 {
+    padding-bottom: 12px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.italy input {
+    padding: 10px;
+    width: 200px;
+    background-color: #796363;
+    border-radius: 3px;
+    border: transparent;
+
+}
+
+::placeholder {
+    color: white;
+}
+
 
 /* MEDIA QUERIES STARTS HERE */
 
@@ -339,6 +529,10 @@ hero3 h2 {
 
     .bars {
         display: block;
+    }
+
+    .content1 {
+        padding-left: 4rem;
     }
 
     .hero1 h1 {
@@ -391,7 +585,7 @@ hero3 h2 {
     .hero3 {
         width: 100%;
         height: 53rem;
-        background-color: skyblue;
+        background-color: white;
     }
 
     .boxes {
@@ -431,6 +625,86 @@ hero3 h2 {
         font-size: 9px;
     }
 
+    .hero5 {
+        background-color: white;
+        width: 100%;
+        height: 35rem;
+        padding-top: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        background-color: #F5F7FA;
+    }
+
+    .content5 {
+        width: 65%;
+        height: 7rem;
+        background-color: #F5F7FA;
+    }
+
+    .row1 {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .row2 {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .heading {
+        padding-top: 3rem;
+    }
+
+    .smallboxes {
+        height: 20rem;
+    }
+
+    .cat1 {
+        font-size: 40px;
+
+    }
+
+    .cat2 {
+        font-size: 38px;
+
+    }
+
+    .country {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+    }
+
+    .german {
+        width: 53vw;
+        padding-bottom: 4rem;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 40rem;
+        overflow-x: hidden;
+    }
+
+    .hungary {
+        width: 7rem;
+    }
+
+    .footer {
+        width: 100%;
+        max-width: 100%;
+    }
+    .smallboxes{
+        background-color: #F5F7FA;
+    }
 
 }
 
@@ -501,10 +775,14 @@ hero3 h2 {
     }
 
     /* New */
+
     .hero3 {
+        display: flex;
         width: 100%;
         height: 53rem;
-        background-color: skyblue;
+        background-color: white;
+        flex-direction: column;
+        align-items: center;
     }
 
     .boxes {
@@ -522,7 +800,7 @@ hero3 h2 {
     }
 
     .hero4 {
-        height: 50rem;
+        height: 35rem;
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -541,6 +819,75 @@ hero3 h2 {
     .hero4 p {
         font-size: 9px;
     }
+
+    .hero5 {
+        gap: 3rem;
+    }
+
+    .smallboxes {
+        width: 65%;
+    }
+
+    .hero5 {
+        display: flex;
+        gap: 3rem;
+        flex-direction: column;
+        height: 25rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .content5 {
+        width: 55%;
+        height: 7rem;
+        background-color: #F5F7FA;
+    }
+
+    .heading {
+        padding-top: 3rem;
+    }
+
+    .smallboxes {
+        height: 20rem;
+    }
+
+    .cat1 {
+        font-size: 40px;
+
+    }
+
+    .cat2 {
+        font-size: 38px;
+
+    }
+
+    .country {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+    }
+
+    .german {
+        width: 48vw;
+        padding-bottom: 4rem;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 40rem;
+    }
+
+    .hungary {
+        width: 7rem;
+    }
+
+    .france {
+        width: ;
+    }
+
 
 }
 
@@ -574,7 +921,7 @@ hero3 h2 {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        background-color: skyblue;
+        background-color: white;
     }
 
     .boxes {
@@ -611,6 +958,19 @@ hero3 h2 {
 
     .hero4 p {
         font-size: 9px;
+    }
+
+    .smallboxes {
+        width: 50%;
+    }
+
+    .hero5 {
+        gap: 5rem;
+    }
+
+    .content5 {
+        width: 35%;
+        background-color: #F5F7FA;
     }
 }
 
